@@ -16,6 +16,6 @@ En el proyecto este algoritmo se utilizó para ordenar los documentos cargados m
 
 El RadixSort es un algoritmo de ordenamiento que ordena números enteros analizando sus dígitos de forma individual. Como los enteros pueden representar cadenas de caracteres (como nombres o fechas) se puede decir que radix sort no está limitado sólo a los enteros. Este algoritmo ordena los elementos la cantidad de veces de dígitos que tenga el número con mayor cantidad de dígitos, por lo que si el número tiene muchos dígitos el algoritmo se puede volver sumamente ineficiente. 
 
-Este algoritmo fue utilizado en el proyecto para ordenar los documentos de acuerdo a la cantidad de bytes de estos documentos, de igual manera los ordena ascendentemente y los bytes del documento se obtienen como se explicoó en los algoritmos anteriores. 
+Este algoritmo fue utilizado en el proyecto para ordenar los documentos de acuerdo a la cantidad de bytes de estos documentos, de igual manera los ordena ascendentemente y los bytes del documento se obtienen como se explicó en los algoritmos anteriores. 
 
 #
